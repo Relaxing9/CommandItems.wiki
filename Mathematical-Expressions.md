@@ -11,7 +11,7 @@ Implements a small expression parser that can be used to evaluate mathematical e
 
 The expression parser can deal with c-style arithmetic expressions, a couple examples:
 
-* The gaussian pdf: <code>1/sqrt(2&pi;sigma<sup>2</sup>)*exp(-(x-mu)<sup>2</sup>/(2*sigma<sup>2</sup>))</code>
+* The gaussian pdf: <code>1/sqrt(2&pi;&sigma;<sup>2</sup>)*exp(-(x-&mu;)<sup>2</sup>/(2*&sigma;<sup>2</sup>))</code>
 * A gaussian random variable with mu = 5, sigma = 3: `randn()*3 + 5`
 * A uniformly distributed random value between 10 and 20: `round(10 + 10 * rand())`
 
